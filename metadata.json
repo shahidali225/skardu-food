@@ -1,0 +1,6 @@
+{
+  "name": "Skardu Food",
+  "description": "Multi-vendor food delivery marketplace for Skardu & Gilgit-Baltistan featuring unified Customer, Restaurant, Rider, and Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
